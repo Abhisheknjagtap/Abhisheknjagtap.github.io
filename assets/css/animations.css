@@ -1,0 +1,8 @@
+.preloader{position:fixed;inset:0;background:var(--color-base);display:grid;place-items:center;z-index:80;transition:opacity .4s ease}
+.preloader.hide{opacity:0;pointer-events:none}
+.preloader-logo{width:120px}
+.stroke-path{fill:none;stroke:var(--color-accent);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:260;stroke-dashoffset:260;animation:draw 1.2s ease-out forwards}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .55s ease-out,transform .55s ease-out}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
