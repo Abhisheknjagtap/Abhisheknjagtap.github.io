@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Abhishek Jagtap — Design is not what you make. It's what you feel." />
+  <title>Abhishek Jagtap — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/spacegrotesk/v20/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTcviYwYZ8UA3J58.woff2" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <svg class="preloader-logo" viewBox="0 0 200 120" role="img" aria-label="AJ">
+      <path d="M30 95 L65 25 L100 95 M46 62 H84" class="stroke-path"></path>
+      <path d="M140 25 V82 C140 90 134 96 126 96 C118 96 112 91 110 84" class="stroke-path"></path>
+    </svg>
+  </div>
+
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="site-nav" id="site-nav">
+    <a class="brand" href="#hero">AJ</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#projects">Work</a>
+      <a href="#philosophy">Process</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#projects">Work</a>
+      <a href="#philosophy">Process</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-content reveal-stagger">
+        <p class="eyebrow reveal">PORTFOLIO — 2025</p>
+        <h1 class="reveal">Most designers make things.</h1>
+        <h1 class="accent reveal">Abhishek makes you feel them.</h1>
+        <p class="hero-copy reveal">I live in the process. I research before I render. I question before I create. I craft interfaces that give ideas a body worth inhabiting.</p>
+        <div class="cta-row reveal">
+          <a class="btn btn-primary" href="#projects">See the Work</a>
+          <a class="btn btn-secondary" href="#philosophy">Read the Story</a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>SCROLL</span>
+        <i></i>
+      </div>
+    </section>
+
+    <section class="philosophy" id="philosophy">
+      <div class="container">
+        <h2 class="reveal">Why I Design</h2>
+        <div class="belief-grid reveal-stagger">
+          <article class="belief-card reveal">
+            <span class="belief-num">01</span>
+            <h3>Design is not what you make.</h3>
+            <p>It's what you feel. Every pixel either earns its place or it doesn't. I design for the moment someone's breath catches — not for the stakeholder presentation.</p>
+          </article>
+          <article class="belief-card reveal">
+            <span class="belief-num">02</span>
+            <h3>Research is the foundation.</h3>
+            <p>I don't open Figma until I understand the person on the other side. Ethnographic observation, behavioural interviews, system mapping — the work begins long before the artboard.</p>
+          </article>
+          <article class="belief-card reveal">
+            <span class="belief-num">03</span>
+            <h3>The journey is the product.</h3>
+            <p>Process isn't a prerequisite to the work. It is the work. The iterations, the dead ends, the pivots — that's where design actually happens.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="reveal">Selected Work</h2>
+        <p class="section-subline reveal">Three case studies. Each one a different kind of problem.</p>
+      </div>
+      <article class="project-panel reveal">
+        <div class="project-copy">
+          <span class="project-num">01</span>
+          <h2>VELVET</h2>
+          <p>A nightlife discovery app for Gen Z — where finding the night feels as electric as living it.</p>
+          <div class="tags"><span>Mobile App</span><span>UI Design</span><span>Brand Identity</span></div>
+          <a href="#">View Case Study →</a>
+        </div>
+        <div class="project-visual"><span>[ Project Visual ]</span></div>
+      </article>
+      <article class="project-panel alt reveal">
+        <div class="project-copy">
+          <span class="project-num">02</span>
+          <h2>ANKUR</h2>
+          <p>An ethnographic research booklet documenting the quiet dignity of strawberry farming in Mahabaleshwar.</p>
+          <div class="tags"><span>Editorial Design</span><span>UX Research</span><span>Print</span></div>
+          <a href="#">View Case Study →</a>
+        </div>
+        <div class="project-visual"><span>[ Project Visual ]</span></div>
+      </article>
+      <article class="project-panel reveal">
+        <div class="project-copy">
+          <span class="project-num">03</span>
+          <h2>PARIVAHAN SEWA</h2>
+          <p>Redesigning India's national transport portal from the ground up — IA audit, card sorting, and a Figma-ready sitemap.</p>
+          <div class="tags"><span>Information Architecture</span><span>UX Strategy</span><span>Government</span></div>
+          <a href="#">View Case Study →</a>
+        </div>
+        <div class="project-visual"><span>[ Project Visual ]</span></div>
+      </article>
+    </section>
+
+    <section class="toolkit" id="toolkit">
+      <div class="container">
+        <h2 class="reveal">The Toolkit</h2>
+        <p class="section-subline reveal">I don't collect tools. I master the ones that serve the work.</p>
+        <div class="tool-grid reveal-stagger">
+          <article class="tool-card reveal">
+            <p class="tool-label">DESIGN</p><hr>
+            <div class="skill" data-level="95"><span>Figma</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="88"><span>Adobe Illustrator</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="85"><span>Adobe Photoshop</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="80"><span>Adobe InDesign</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="75"><span>Blender</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="70"><span>Autodesk Maya</span><div class="bar"><i></i></div></div>
+          </article>
+          <article class="tool-card reveal">
+            <p class="tool-label">RESEARCH & STRATEGY</p><hr>
+            <div class="skill" data-level="90"><span>Ethnographic Research</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="88"><span>User Interviews</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="78"><span>Quantitative Analysis</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="92"><span>Persona & Journey Mapping</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="85"><span>Usability Testing</span><div class="bar"><i></i></div></div>
+          </article>
+          <article class="tool-card reveal">
+            <p class="tool-label">MOTION & 3D</p><hr>
+            <div class="skill" data-level="82"><span>DaVinci Resolve</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="75"><span>Blender 3D</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="70"><span>Maya 3D</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="78"><span>Motion Graphics</span><div class="bar"><i></i></div></div>
+          </article>
+          <article class="tool-card reveal">
+            <p class="tool-label">AI TOOLS</p><hr>
+            <div class="skill" data-level="92"><span>ChatGPT</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="90"><span>Claude</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="88"><span>GitHub Copilot</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="80"><span>Perplexity</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="78"><span>Gemini</span><div class="bar"><i></i></div></div>
+          </article>
+          <article class="tool-card reveal wide">
+            <p class="tool-label">DISCIPLINES</p><hr>
+            <div class="skill" data-level="95"><span>UI Design</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="90"><span>UX Research</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="88"><span>Visual Design</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="85"><span>Typography</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="82"><span>Branding</span><div class="bar"><i></i></div></div>
+            <div class="skill" data-level="80"><span>Editorial Design</span><div class="bar"><i></i></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="eyebrow">WHAT'S NEXT</p>
+        <h2>Let's make something worth feeling.</h2>
+        <p>Open to full-time roles, freelance collaborations, and conversations that go somewhere. If you've made it this far, you already know we'd work well together.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:abhishek@example.com">Email Abhishek</a>
+          <a class="btn btn-secondary" href="#">View LinkedIn</a>
+        </div>
+        <small>Based in Pune, India · Available for remote work globally</small>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2025 Abhishek Jagtap</span>
+    <span>Designed & coded with intent.</span>
+  </footer>
+
+  <script src="assets/js/particles.js" defer></script>
+  <script src="assets/js/cursor.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
